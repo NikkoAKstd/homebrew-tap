@@ -2,17 +2,17 @@
 class Neo < Formula
   desc "Self-hosted AI agent with a web interface and a command line"
   homepage "https://github.com/NikkoAKstd/neo"
-  version "1.18.0"
+  version "1.19.0"
   license "MIT"
   depends_on :macos
 
   on_arm do
-    url "https://github.com/NikkoAKstd/neo/releases/download/v1.18.0/neo-v1.18.0-aarch64-macos.tar.gz"
-    sha256 "40c8f56ab7a45a323b4384205ffa99bd3de35f4267b74ad68a77499dcab2f271"
+    url "https://github.com/NikkoAKstd/neo/releases/download/v1.19.0/neo-v1.19.0-aarch64-macos.tar.gz"
+    sha256 "b976a789e69dc349fd9b64856452796b62b3795c78239fb43be7f4c6adfe1001"
   end
   on_intel do
-    url "https://github.com/NikkoAKstd/neo/releases/download/v1.18.0/neo-v1.18.0-x86_64-macos.tar.gz"
-    sha256 "7018d38f7a778f9d796cf6e1c0d74783223ef663db125535e4c64a5c7149837a"
+    url "https://github.com/NikkoAKstd/neo/releases/download/v1.19.0/neo-v1.19.0-x86_64-macos.tar.gz"
+    sha256 "0ea281aac519fdf0245d7f0442e5816dbdf41042f4092094d3db537dfa41a7f4"
   end
 
   def install
